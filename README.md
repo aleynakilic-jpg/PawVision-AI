@@ -56,7 +56,23 @@ PawVision-AI/
 * Expand the dataset with additional animal categories.
 * Experiment with model optimization techniques.
 * Develop a real-time animal detection application.
-
+  
 ⸻
+
+## 🖼️ Detection Results
+
+The following images demonstrate the model's object detection results using YOLOv8.
+
+### Cat Detection
+
+![Cat Detection](cat_detection.jpg)
+
+![Cat Detection 2](cat_detection2.jpg)
+
+### Dog Detection
+
+![Dog Detection](dog_detection.jpg)
+
+![Dog Detection 2](dog_detection2.jpg)
 
 PawVision AI | Exploring the potential of Computer Vision and Deep Learning.
